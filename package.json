@@ -1,0 +1,11 @@
+{
+  "name": "u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: the funniest thing a GPS unit could say to a driver who is completely lost.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
